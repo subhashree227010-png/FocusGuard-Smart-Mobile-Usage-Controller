@@ -1,0 +1,29 @@
+# Gradle & build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Android Studio / IntelliJ IDEA
+*.iml
+.idea/
+*.hprof
+*.jks
+*.keystore
+
+# Local machine configuration (contains local SDK path)
+local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Packaged debug APK (publish via GitHub Releases instead of committing binary)
+*.apk

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusGuard</string>
+    <string name="channel_monitoring">Monitoring status</string>
+    <string name="channel_monitoring_desc">Shows when FocusGuard is actively measuring selected app time.</string>
+    <string name="channel_alerts">Limit alerts &amp; task reminders</string>
+    <string name="channel_alerts_desc">Friendly warnings when you reach your recreational time limit.</string>
+    <string name="channel_break">Focus break countdown</string>
+    <string name="channel_break_desc">Ongoing countdown timer and Emergency Unlock during a No-Scroll break.</string>
+    <string name="channel_break_done">Break finished</string>
+    <string name="channel_break_done_desc">Lets you know when a break ends and apps are available again.</string>
+</resources>
